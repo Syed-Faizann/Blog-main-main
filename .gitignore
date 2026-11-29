@@ -43,6 +43,7 @@ next-env.d.ts
 # Prisma
 /app/generated/prisma
 /lib/generated/prisma
+/prisma/generated-client
 prisma/*.db
 prisma/*.db-journal
 
